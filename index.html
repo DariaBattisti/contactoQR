@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto QR</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+    <!-- Libreria QRCode.js desde CDN (Cloudflare) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Formulario de Contacto para generar Código QR</h1>
+        
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="nombre">
+                    Nombre completo <span class="required">*</span>
+                </label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="form-group">
+                <label for="movil">
+                    Teléfono móvil <span class="required">*</span>
+                </label>
+                <input type="tel" id="movil" name="movil" required>
+                <p class="hint">Este número funciona para WhatsApp.</p>
+            </div>
+
+            <div class="form-group">
+                <label for="casa">
+                    Teléfono casa <span class="optional">(Opcional)</span>
+                </label>
+                <input type="tel" id="casa" name="casa">
+            </div>
+
+            <div class="form-group">
+                <label for="trabajo">
+                    Teléfono trabajo <span class="optional">(Opcional)</span>
+                </label>
+                <input type="tel" id="trabajo" name="trabajo">
+            </div>
+
+            <div class="form-group">
+                <label for="email">
+                    Correo electrónico <span class="optional">(Opcional)</span>
+                </label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-group">
+                <label for="direccion">
+                    Dirección <span class="optional">(Opcional)</span>
+                </label>
+                <input type="text" id="direccion" name="direccion">
+            </div>
+
+            <div class="form-group">
+                <label for="empresa">
+                    Empresa <span class="optional">(Opcional)</span>
+                </label>
+                <input type="text" id="empresa" name="empresa">
+            </div>
+
+            <div class="form-group">
+                <label for="website">
+                    Sitio web <span class="optional">(Opcional)</span>
+                </label>
+                <input type="url" id="website" name="website">
+            </div>
+
+            <div class="form-group">
+                <label for="notas">
+                    Notas adicionales <span class="optional">(Opcional)</span>
+                </label>
+                <textarea id="notas" name="notas"></textarea>
+            </div>
+
+            <button type="submit" class="btn">Presiona aquí para generar el código QR</button>
+        </form>
+
+        <section id="qrSection">
+            <h2>Tu Código QR está listo!</h2>
+            <div id="qrcode"></div>
+            <p class="info-text">
+                Escanea este código y guarda el contacto.<br>                
+            </p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

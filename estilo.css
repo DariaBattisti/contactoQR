@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: hsl(207, 89%, 65%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 32px 8px;
+}
+
+.container {
+    background: #ffffff;
+    border-radius: 10px;  
+    max-width: 720px;
+    width: 100%;
+    padding: 28px 32px;
+    box-shadow: 0 4px 12px rgba(24, 24, 24, 0.12);
+}
+
+h1 {
+    text-align: center;
+    font-size: 22px;
+    color: #085895;
+    margin-bottom: 22px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    color: #414141;
+    margin-bottom: 5px;
+}
+
+.required {
+    color: #fe3232;
+    font-weight: 600;
+}
+
+.optional {
+    font-size: 12px;
+    color: #747171;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 0;
+    border: 1px solid #449ede;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #16488a;
+    border-width: 2px;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.hint {
+    font-size: 12px;
+    color: #656161;
+    margin-top: 4px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px 14px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #20549b;
+    color: white;
+}
+
+.btn:hover {
+    background: #3862eb;
+}
+
+#qrSection {
+    display: none;
+    margin-top: 22px;
+    padding-top: 18px;
+}
+
+#qrSection.show {
+    display: block;
+}
+
+#qrSection h2 {
+    text-align: center;
+    font-size: 18px;
+    color: #1c4bb1;
+    margin-bottom: 12px;
+}
+
+#qrcode {
+    display: flex;
+    justify-content: center;
+    margin: 12px 0;
+    padding: 10px;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+.info-text {
+    font-size: 13px;
+    text-align: center;
+    color: #5f5d5d;
+    line-height: 1.4;
+}
+
